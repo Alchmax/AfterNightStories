@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>After Night Stories</title>
+  <meta name="title" content="After Night Stories | Horror Survival">
+  <meta name="description"
+    content="A psychological horror experience. 2:13 AM. The darkness is watching. Can you survive the night?">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://afternightstories.netlify.app/">
+  <meta property="og:title" content="After Night Stories">
+  <meta property="og:description" content="Don't let the timer reach zero. The darkness is inches away.">
+  <meta property="og:image" content="https://afternightstories.netlify.app/preview-image.jpg">
+  <meta name="theme-color" content="#050505">
+  <link rel="icon" type="image/png" href="./assets/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onselectstart="return false">
+  <div class="vhs-overlay" hidden></div>
+  <div class="scanlines"></div>
+
+  <div id="title-screen">
+    <h1 id="game-title">2:13 AM</h1>
+    <p>After Night Stories</p>
+    <a href="https://nakshhh.netlify.app" target="_blank" class="portfolio-btn">
+      📖 The Author's Archive
+    </a>
+    <button id="start-btn">START</button>
+  </div>
+
+  <div id="chapter-screen" hidden>
+    <h1>Select Chapter</h1>
+    <div id="chapter-list"></div>
+    <button id="back-btn">← Back</button>
+  </div>
+
+  <div id="game-screen" hidden>
+    <div id="story-text"></div>
+    <div id="choices"></div>
+    <img id="ending-image" alt="" hidden />
+  </div>
+
+  <div id="system-glitch" hidden></div>
+
+  <script type="module" src="game.js"></script>
+</body>
+
+</html>
